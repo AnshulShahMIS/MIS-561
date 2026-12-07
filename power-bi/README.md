@@ -12,7 +12,7 @@ Completed three DataCamp Power BI courses to develop skills in business intellig
 
 Developed foundational skills in Power BI, data preparation, interactive reports, and business intelligence.
 
-[View Certificate](../Certifications/Certification%20of%20Completion%20-%20Introduction%20to%20Power%20BI.pdf)
+[View Certificate](Certification%20of%20Completion%20-%20Introduction%20to%20Power%20BI.pdf)
 
 ### Introduction to DAX in Power BI
 
@@ -20,7 +20,7 @@ Developed foundational skills in Power BI, data preparation, interactive reports
 
 Developed skills in DAX calculations, measures, and analytical expressions to support business reporting and data analysis.
 
-[View Certificate](../Certifications/Certification%20of%20Completion%20-%20Introduction%20to%20DAX%20in%20Power%20BI.png)
+[View Certificate](Certification%20of%20Completion%20-%20Introduction%20to%20DAX%20in%20Power%20BI.pdf)
 
 ### Data Visualization in Power BI
 
@@ -28,7 +28,7 @@ Developed skills in DAX calculations, measures, and analytical expressions to su
 
 Developed skills in communicating business insights through effective visualizations, interactive reports, and dashboard design.
 
-[View Certificate](../Certifications/Certification%20of%20Completion%20-%20Data%20Visualization%20in%20Power%20BI.png)
+[View Certificate](Certification%20of%20Completion%20-%20Data%20Visualization%20in%20Power%20BI.pdf)
 
 ---
 
