@@ -147,4 +147,4 @@ Rebranded an IMDb movie dashboard using IMDb's brand standards and developed an 
 
 **One Thing I Would Change:** Establish the dashboard's color scheme and typography before formatting individual visualizations to reduce rework and ensure consistent branding and accessibility.
 
-*AI Use: ChatGPT assisted with visualization selection, Tableau troubleshooting, brand consistency, accessibility improvements, and drafting the design justification. All visualizations and numerical results were produced in Tableau using the provided IMDb dataset.*
+*AI Use: ChatGPT assisted with Tableau troubleshooting, brand consistency, accessibility improvements, and drafting the improved justification. All visualizations and numerical results were produced in Tableau using the provided datasets.*
