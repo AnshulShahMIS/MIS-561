@@ -70,7 +70,7 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 
 ### Power BI – DataCamp
 
-- **Introduction to Power BI** – September 27, 2026
+- **Introduction to Power BI** – September 28, 2026
 - **Introduction to DAX in Power BI** – October 1, 2026
 - **Data Visualization in Power BI** – October 12, 2026
 
