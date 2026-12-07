@@ -15,7 +15,7 @@ Completed AI Fluency training focused on developing effective and responsible co
 - **Discernment:** Critically evaluating AI-generated responses for accuracy, relevance, and quality.
 - **Diligence:** Using AI responsibly, ethically, and transparently.
 
-[View AI Fluency Certificate](../AI%20Fluency%20Framework%20%26%20Foundations.pdf)
+[View AI Fluency Certificate](anshulshah-AI%20Fluency%20Framework%20%26%20Foundations.pdf)
 
 ---
 
