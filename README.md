@@ -60,9 +60,9 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 
 - **IMDb – Movie Audience Engagement Analysis:** Applied IMDb brand standards to an interactive dashboard analyzing audience engagement across movie genres from 2000–2023 to support advertising decisions. [View Tableau Dashboard](https://public.tableau.com/views/BrandStandardApplicationinTableauAnshulShah/DataMoviesIMDBDashboard)
 
-- **Data Storytelling with Adobe Express:** Developed a branded infographic for Bear Down Bank communicating contactless card adoption, expiration trends, and card modernization opportunities. [View PDF](adobe/shah-data-storytelling.pdf) | [View Adobe Express Project](https://new.express.adobe.com/id/urn:aaid:sc:US:4618639a-f698-483f-a357-67372639b7f2?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)
+- **Data Storytelling with Adobe Express:** Developed a branded infographic for Bear Down Bank communicating contactless card adoption, expiration trends, and card modernization opportunities. [View PDF](adobe/anshulshah-data-storytelling.pdf) | [View Adobe Express Project](https://new.express.adobe.com/id/urn:aaid:sc:US:4618639a-f698-483f-a357-67372639b7f2?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)
 
-- **Product Pitch with Generative AI in Adobe Express:** Developed a business presentation recommending a six-week planning engagement to establish a prioritized contactless card modernization strategy for Bear Down Bank. [View Pitch Deck](adobe/shah-product-pitch.pdf) | [View Adobe Express Project](https://new.express.adobe.com/id/urn:aaid:sc:US:0be915e8-9425-5bb8-9a99-b51c4c20c27c?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)
+- **Product Pitch with Generative AI in Adobe Express:** Developed a business presentation recommending a six-week planning engagement to establish a prioritized contactless card modernization strategy for Bear Down Bank. [View Pitch Deck](adobe/anshulshah-product-pitch.pdf) | [View Adobe Express Project](https://new.express.adobe.com/id/urn:aaid:sc:US:0be915e8-9425-5bb8-9a99-b51c4c20c27c?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)
 
 ---
 
@@ -89,7 +89,7 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 
 - **AI Fluency: Framework & Foundations – Anthropic**
 
-[View AI Fluency Certificate](AI%20Fluency%20Framework%20%26%20Foundations.pdf)
+[View AI Fluency Certificate](ai/anshulshah-AI%20Fluency%20Framework%20%26%20Foundations.pdf)
 
 ---
 
