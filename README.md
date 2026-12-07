@@ -74,7 +74,7 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 - **Introduction to DAX in Power BI** – October 1, 2026
 - **Data Visualization in Power BI** – October 12, 2026
 
-[View Power BI Certifications](Certifications/)
+[View Power BI Training and Certifications](power-bi/)
 
 [View Power BI Training Story](https://public.tableau.com/views/PowerBIBusinessIntelligenceTraining_17906109329990/PowerBIStory)
 
@@ -95,8 +95,9 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 
 ## How I Use AI
 
-I use generative AI tools such as ChatGPT and Claude to brainstorm visualization approaches, critique dashboard designs, troubleshoot technical issues, and improve the clarity of business recommendations. I use AI as a collaborative tool rather than a replacement for independent analysis, critical thinking, or professional judgment. I independently verify numerical findings, validate recommendations against the underlying data, and take responsibility for the accuracy of my final deliverables.
+I use ChatGPT to critique dashboard designs, troubleshoot technical issues, and improve the clarity of business recommendations. I use AI as a collaborative tool rather than a replacement for independent analysis, critical thinking, or professional judgment. I independently verify numerical findings, validate recommendations against the underlying data, and take responsibility for the accuracy of my final deliverables.
 
+[View AI Training and Responsible AI Practices](ai/)
 ---
 
 ## Course Log
@@ -119,7 +120,7 @@ Sarah, when I analyzed Southwest’s 793 accounts, I rolled the order lines up t
 
 At Southwest, I would keep Excel for one-off checks and for cleanup a colleague needs to edit, use Tableau for exploratory analysis and for stories shared outside the company, and use Power BI for recurring reports like Anita’s monthly margin report, where the same source refreshes every month and the losing product lines should be flagged with conditional formatting inside the matrix she already reads. My gap is that I have never published to the Power BI Service or maintained a report other people depend on. To close it, I will rebuild the account analysis in Power BI Desktop from the line-level data, publish it to the Service with scheduled refresh, and keep it running for a month.
 
-*AI Use: Claude assisted with drafting and refining this reflection.*
+*AI Use: ChatGPT assisted with refining this reflection.*
 
 ### November 2, 2026 – Data Storytelling with Adobe Express
 
