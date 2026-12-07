@@ -128,7 +128,7 @@ Developed a work sample for Bear Down Bank using Clearpoint Analytics branding t
 
 **Design Choice:** Used bar charts, an expiration timeline, consistent branding, and key performance indicators to communicate card modernization opportunities and support business decision-making.
 
-[View Work Sample](adobe/shah-data-storytelling.pdf)
+[View Work Sample](adobe/anshulshah-data-storytelling.pdf)
 
 ### November 16, 2026 – Product Pitch with Generative AI in Adobe Express
 
@@ -140,7 +140,7 @@ The presentation addresses this objection by recommending a phased planning enga
 
 *AI Use: ChatGPT assisted with presentation structure and review.*
 
-[View Pitch Deck](adobe/shah-product-pitch.pdf)
+[View Pitch Deck](adobe/anshulshah-product-pitch.pdf)
 
 ### November 23, 2026 – Brand Standard Application in Tableau
 
