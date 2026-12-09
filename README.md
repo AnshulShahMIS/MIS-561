@@ -20,7 +20,7 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 
 **Recommendation:** Prioritize Tables for margin recovery, as the subcategory generated $200,237 in revenue but recorded $16,937 in losses, making it the largest contributor to losses among the three unprofitable subcategories.
 
-**Built with:** Tableau, Excel
+**Built with:** Tableau (calculated fields, interactive filters, scatter plots, custom tooltips), Excel (data cleaning and preparation)
 
 [View the Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/misanshulshah/viz/AdvancinginExcelandTableau-Pt_1AnshulShah/ExploratoryDash#2)
 
@@ -34,7 +34,7 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 
 **Recommendation:** Conduct an account-by-account pricing review of the 10 unprofitable Inside Sales accounts, which collectively lost $30,126 in net contribution. With average discounts ranging from 14.29% to 36.67%, reassessing discount policies could help improve account profitability.
 
-**Built with:** Tableau, Excel
+**Built with:** Tableau (interactive dashboards, filter actions, trend lines, calculated fields), Excel (PivotTables, data aggregation)
 
 [View the Interactive Dashboard on Tableau Public](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2AnshulShah/AccountPortfolioDashboard)
 
@@ -48,7 +48,7 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 
 **Recommendation:** Prioritize the replacement of 211 non-contactless cards expiring in more than 12 months at a total cost of $1,688. Avoid unnecessary early replacement of the 1,482 non-contactless cards scheduled to expire within the next 12 months.
 
-**Built with:** Tableau, Excel
+**Built with:** Tableau (calculated fields, interactive filters, geographic mapping, navigation buttons), Excel (data preparation)
 
 [View the Interactive Dashboard on Tableau Public](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_3AnshulShah/ExploratoryDashboard)
 
