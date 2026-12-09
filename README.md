@@ -14,7 +14,7 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 
 **Client:** Southwest Office Solutions
 
-**For:** Anita
+**For:** Anita Reyes, VP of Merchandising
 
 **Decision:** Which product subcategory should be prioritized for a margin recovery plan?
 
@@ -28,7 +28,7 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 
 **Client:** Southwest Office Solutions
 
-**For:** Marcus
+**For:** Marcus Reyes
 
 **Decision:** Which customer accounts should be prioritized for a pricing and discount policy review?
 
