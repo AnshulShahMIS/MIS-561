@@ -98,11 +98,12 @@ My name is Anshul Shah, and I am a Master's student in Management Information Sy
 I use ChatGPT to critique dashboard designs, troubleshoot technical issues, and improve the clarity of business recommendations. I use AI as a collaborative tool rather than a replacement for independent analysis, critical thinking, or professional judgment. I independently verify numerical findings, validate recommendations against the underlying data, and take responsibility for the accuracy of my final deliverables.
 
 [View AI Training and Responsible AI Practices](ai/)
+
 ---
 
 ## Course Log
 
-### September 27, 2026 – Introduction to Power BI
+### September 28, 2026 – Introduction to Power BI
 
 Completed introductory Power BI training covering data preparation, interactive reports, and business intelligence fundamentals.
 
@@ -130,7 +131,7 @@ Developed a work sample for Bear Down Bank using Clearpoint Analytics branding t
 
 [View Work Sample](adobe/anshulshah-data-storytelling.pdf)
 
-### November 16, 2026 – Product Pitch with Generative AI in Adobe Express
+### November 15, 2026 – Product Pitch with Generative AI in Adobe Express
 
 Developed a pitch recommending a six-week first phase to establish a prioritized contactless card modernization strategy.
 
